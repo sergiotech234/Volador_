@@ -1,13 +1,8 @@
-# Interfaces y métodos default en Java
+Crea la interfaz Volador con estos miembros: 
+• Constante ALTURA_MAXIMA_METROS = 12000. 
+• Método abstracto volar(). 
+• Método default aterrizar(). 
+• Método default despegar(), que llama a un método private anunciar(String mensaje) de la propia interfaz para mostrar su texto con un formato común. 
+• Método static descripcion(), que devuelve un texto que explique qué es un Volador. Ave y Avion implementan Volador y sobrescriben volar() con un mensaje propio. Ave usa el aterrizar() por defecto. Avion lo sobrescribe con un mensaje propio.
+Clase de prueba: MainVolador, con un array Volador[]. Para cada elemento llama a despegar(), volar() y aterrizar(). Muestra además Volador.descripcion() y la constante.
 
-## Descripción
-Ejercicio de Java para practicar interfaces, métodos abstractos, métodos `default`, métodos `static` y métodos `private`.
-
-## Funcionamiento
-- `Volador` define la constante `ALTURA_MAXIMA_METROS`, el método abstracto `volar()`, el método `default` `aterrizar()`, el método `default` `despegar()` y el método privado `anunciar(String mensaje)`, utilizado para mostrar mensajes con un formato común.
-- También incluye el método estático `descripcion()`, que devuelve una explicación de qué es un objeto volador.
-- `Ave` y `Avion` implementan `Volador` y sobrescriben `volar()` con mensajes propios.
-- `Ave` utiliza el método `aterrizar()` por defecto, mientras que `Avion` lo sobrescribe con su propio mensaje.
-
-## Prueba
-La clase `MainVolador` crea un array `Volador[]` con un ave y un avión. Recorre el array llamando a `despegar()`, `volar()` y `aterrizar()`. También muestra el resultado de `Volador.descripcion()` y el valor
